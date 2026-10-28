@@ -15,6 +15,8 @@ and published by Slash-Dav Technology:
   • Bubble Shooter — A classic bubble-popping puzzle game
   • Tic Tac Toe — A two-player strategy game
   • Rush Runner — An endless runner arcade game
+  • Bamba — An endless runner arcade game
+  
 
 Collectively referred to as the "Games" throughout this document.
 By downloading, installing, or playing any of these Games, you agree
