@@ -11,7 +11,7 @@ Last Updated: February 28, 2026
 This Privacy Policy applies to the following mobile games developed
 and published by Slash-Dav Technology:
 
-  • Block Blast — A puzzle block-clearing game
+  • Kenke Block — A puzzle block-clearing game
   • Bubble Shooter — A classic bubble-popping puzzle game
   • Tic Tac Toe — A two-player strategy game
   • Rush Runner — An endless runner arcade game
